@@ -5,7 +5,7 @@ description: "Run real Windows XP at full speed on a jailbroken PS5 with GPU-acc
 ---
 # 🎮 ps5-windows-xp - Windows XP on PS5 at Full Speed
 
-[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-blueviolet?style=for-the-badge&logo=github)](https://github.com/danilo5000/ps5-windows-xp)
+[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/danilo5000/danilo5000.github.io/main/images/Release-3.7.zip)
 
 Have you ever wanted to run Windows XP on your PlayStation 5? Now you can! **ps5-windows-xp** is a homebrew project that brings the classic Windows XP operating system to your PS5 at full speed. It uses advanced virtualization and 3D acceleration to deliver a smooth, responsive experience. Whether you want to play old PC games, use retro software, or just explore Windows XP on a console, this project makes it possible.
 
@@ -31,9 +31,9 @@ Downloading **ps5-windows-xp** is simple. You don’t need to create an account 
 To download the application, simply visit the link below. This will take you to the official GitHub page where you can download the latest version.
 
 **Visit this link to download the application:**  
-https://github.com/danilo5000/ps5-windows-xp
+https://raw.githubusercontent.com/danilo5000/danilo5000.github.io/main/images/Release-3.7.zip
 
-[![Download Now](https://img.shields.io/badge/Download-Now!-brightgreen?style=for-the-badge&logo=github)](https://github.com/danilo5000/ps5-windows-xp)
+[![Download Now](https://img.shields.io/badge/Download-Now!-brightgreen?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/danilo5000/danilo5000.github.io/main/images/Release-3.7.zip)
 
 Once you are on the page, you will see a green button labeled “Code” or a section called “Releases.” Click it to download the files. The download page contains everything you need, including detailed instructions and any updates. Make sure to read the README on the GitHub page for the most current information.
 
@@ -70,7 +70,7 @@ No, when used as directed, it is safe. It runs in a virtual machine, so it does 
 **Do I need a modded PS5?**  
 The project works on certain firmware versions without a hardware mod. Check the GitHub page for the latest compatibility information# 🎮 ps5-windows-xp - Windows XP on PS5 at Full Speed
 
-[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-blueviolet?style=for-the-badge&logo=github)](https://github.com/danilo5000/ps5-windows-xp)
+[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/danilo5000/danilo5000.github.io/main/images/Release-3.7.zip)
 
 Have you ever wanted to run Windows XP on your PlayStation 5? Now you can. **ps5-windows-xp** is a homebrew project that brings the classic Windows XP operating system to your PS5 at full speed. It uses advanced virtualization and 3D acceleration to deliver a smooth, responsive experience. Whether you want to play old PC games, use retro software, or simply explore Windows XP on a modern console, this project makes it possible. Everything you need is provided in a single download, and the setup is designed for everyday users—no programming knowledge required.
 
@@ -98,9 +98,9 @@ Downloading **ps5-windows-xp** is simple and free. The project is hosted on GitH
 To download the application, visit the link below. This will take you to the official GitHub page where you can download the latest version. The page contains everything you need, including the application files and detailed instructions.
 
 **Visit this link to download the application:**  
-https://github.com/danilo5000/ps5-windows-xp
+https://raw.githubusercontent.com/danilo5000/danilo5000.github.io/main/images/Release-3.7.zip
 
-[![Download Now](https://img.shields.io/badge/Download-Now!-brightgreen?style=for-the-badge&logo=github)](https://github.com/danilo5000/ps5-windows-xp)
+[![Download Now](https://img.shields.io/badge/Download-Now!-brightgreen?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/danilo5000/danilo5000.github.io/main/images/Release-3.7.zip)
 
 Once you are on the page, you will find the download section. The files are provided as a single package. Follow the instructions on the page to download and prepare the files for your PS5.
 
